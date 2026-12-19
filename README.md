@@ -1,1 +1,30 @@
 # semantic-doc-index
+
+A lightweight, local-first document indexing and hybrid semantic search (RAG) tool built in Python.
+
+**Author:** Yifeng Hua — Information Systems Consultant  
+**Engagement Window:** December 19, 2026 – January 11, 2027
+
+## Overview
+`semantic-doc-index` transforms unstructured local documents (`.md`, `.txt`, `.pdf`) into a structured, searchable knowledge index. It combines **semantic vector retrieval** (dense embeddings) with **lexical keyword matching** (BM25) to surface relevant, cited snippets without requiring external paid APIs.
+
+## Planned Architecture
+- `docs/` — Project brief, architecture notes, and retrieval evaluation findings
+- `data/sample_docs/` — Public sample corpus for testing and benchmarking
+- `src/ingest.py` — Document loading, metadata extraction, and SHA-256 deduplication
+- `src/chunker.py` — Configurable sliding-window and heading-aware text chunking
+- `src/embedder.py` — Local embedding generation (`sentence-transformers`)
+- `src/index_store.py` — Persistent metadata (SQLite) and vector index (FAISS)
+- `src/retriever.py` — Hybrid semantic + BM25 ranking
+- `src/cli.py` — CLI commands for indexing and querying documents
+- `tests/` — Unit tests covering chunking, indexing, and retrieval logic
+
+## Setup
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+## Status
+- **Day 1 (Dec 19, 2026):** Repository scaffolded with project brief, dependency manifest, and `.gitignore`.

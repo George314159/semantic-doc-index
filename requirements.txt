@@ -1,0 +1,12 @@
+# Core document parsing & CLI
+pypdf>=5.0.0
+rank-bm25>=0.2.2
+
+# Embeddings & local vector search
+numpy>=1.26.0
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+
+# Testing & linting
+pytest>=8.0.0
+ruff>=0.6.0
