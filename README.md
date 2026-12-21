@@ -28,3 +28,4 @@ pip install -r requirements.txt
 
 ## Status
 - **Day 1 (Dec 19, 2026):** Repository scaffolded with project brief, dependency manifest, and `.gitignore`.
+- **Day 2 (Dec 21, 2026):** Added sample corpus (`data/sample_docs/`), document ingestion & SHA-256 deduplication module (`src/ingest.py`), and unit tests (`tests/test_ingest.py`).

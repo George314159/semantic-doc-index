@@ -1,0 +1,12 @@
+Chunking Strategies for Local RAG Systems
+
+Before generating embeddings, long documents must be split into smaller passages (chunks) that fit inside embedding model context limits while keeping each passage focused on a coherent idea.
+
+1. Fixed-Size Sliding Window
+A sliding window splits text into chunks of N words or characters with an overlap of M units between consecutive chunks. Overlap prevents concepts that fall across a boundary from being severed.
+
+2. Heading-Aware Chunking
+For structured documents like Markdown, splitting along section headings preserves topical boundaries. Oversized sections can then be subdivided using a sliding window as a fallback.
+
+3. Trade-Offs
+Smaller chunks (100-200 words) often improve retrieval precision for specific facts, while larger chunks (300-500 words) retain broader context for explanatory or multi-step questions.
