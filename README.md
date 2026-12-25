@@ -32,3 +32,4 @@ pip install -r requirements.txt
 - **Day 3 (Dec 22, 2026):** Added heading-aware and sliding-window chunking module (`src/chunker.py`) with section breadcrumb provenance and unit tests (`tests/test_chunker.py`).
 - **Day 4 (Dec 23, 2026):** Added local embedding module (`src/embedder.py`) supporting `sentence-transformers` and a zero-dependency signed feature-hashing TF-IDF fallback, plus unit tests (`tests/test_embedder.py`).
 - **Day 5 (Dec 24, 2026):** Added persistent SQLite metadata and vector store (`src/index_store.py`) with SHA-256 incremental syncing, cascading deletes, and unit tests (`tests/test_index_store.py`).
+- **Day 6 (Dec 25, 2026):** Added hybrid semantic + Okapi BM25 retriever (`src/retriever.py`) with weighted linear and Reciprocal Rank Fusion (RRF) scoring, plus unit tests (`tests/test_retriever.py`).
